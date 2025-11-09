@@ -1,0 +1,257 @@
+.App {
+    padding: 42px 50px;
+    background-color: #D9D9D9;
+}
+
+.header {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 34px;
+    position: sticky;
+    top: 20px;
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-items: center;
+    padding: 20px 35px;
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    flex: 0 0 200px;
+}
+
+.logo-container img {
+    margin: auto;
+}
+
+.search-bar {
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    flex: 1;
+}
+
+.search-input {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    padding: 16px;
+    justify-items: center;
+    color: black;
+}
+
+.search-input input {
+    border: none;
+    background: none;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    padding: 10px 30px;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    flex: 0 0 180px;
+}
+.profile {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    margin-right: auto;
+}   
+
+.profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.user-name {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.user-role {
+    color: #ABABAB;
+    font-size: 12px;
+}
+
+.layout {
+    display: flex;
+    gap: 36px;
+    height: calc(100vh - 180px);
+    margin-top: 42px;
+    position: relative;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 225px;
+    min-height: 80%;
+    position: sticky;
+    top: 20px;
+    left: 0;
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 30px 21px 20px 21px;
+}
+
+.top-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 205px;
+}
+
+.menu-items {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+}
+
+.menu-items h3 {
+    color: #ABABAB;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.general-items h3 {
+    color: #ABABAB;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.menu-nav-items {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    color: #515050;
+}
+
+.menu-nav-items a {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    align-items: center;
+    justify-items: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    width: 100%;
+    color: #515050;
+}
+
+.menu-nav-items .active {
+    background-color: white;
+    color: black;
+}
+
+.log-out {
+    margin-top: auto;
+}
+
+.dashboard {
+    flex: 1;
+    overflow-y: auto;
+    height: 100%;
+    padding-right: 16px;
+    margin-bottom: 24px;
+}
+
+.dashboard h1 {
+    margin: 0 0 30px 0;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 22px 32px;
+    flex: 0 0 calc(33.333% - 20px);
+}
+
+.card-content {
+    display: flex;
+    gap: 25px;
+    flex-direction: column;
+}
+
+.card-header {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.card-title {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.card-info {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.card-value {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.card-percent {
+    font-size: 16px;
+}
+
+.percent-up {
+    color: #16B900;
+}
+
+.percent-down {
+    color: #FF0000;
+}
+
+.percent-neutral {
+    color: #FFD400;
+}
